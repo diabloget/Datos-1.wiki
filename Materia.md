@@ -18,3 +18,4 @@ Java se distribuye en varias formas.
  * JRE ➝ Mínimo para ejecutar un programa en Java.
  * JDK ➝ JRE + SE
  * Servidores de aplicaciones ➝ Implementación de EE
+![Diagrama de Java ](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Diagrama%20Funcionamiento%20de%20Java.png)
