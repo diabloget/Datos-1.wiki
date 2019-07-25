@@ -7,10 +7,8 @@ Breve introducción a Java.
 * La única máquina capaz de ejecutar el ByteCode es la "Java Virtual Machine" o JVM.
 * La JVM es especificada por Oracle y es implementada por varias empresas, es decir, existen difrentes marcas de JVM: Oracle, IBM...
 * En una computadora pueden correr varias instrucciones de JVM.
-
-Cada proceso de Java se ejecuta en una JVM aparte.
-
-Java + JVM + utilidades para programar conforman una plataforma de software para el desarrollo de aplicaciones de usuario final.
+* Cada proceso de Java se ejecuta en una JVM aparte.
+* Java + JVM + utilidades para programar conforman una plataforma de software para el desarrollo de aplicaciones de usuario final.
   
 Existen Varias Plataformas en Java.
  * SE (Estándar)
