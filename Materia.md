@@ -14,6 +14,7 @@ Existen Varias Plataformas en Java.
  * SE (Estándar)
  * ME (Móbiles)
  * EE (Servers)
+
 Java se distribuye en varias formas.
  * JRE ➝ Mínimo para ejecutar un programa en Java.
  * JDK ➝ JRE + SE
