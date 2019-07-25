@@ -1,4 +1,4 @@
-*** Tema: Programación orientada a objetos
+# Tema: Programación orientada a objetos
 Breve introducción a Java.
  
   Java es un lenguaje de programación orientado a objetos.
