@@ -23,8 +23,8 @@
 ![Diagrama de Java ](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Diagrama%20Funcionamiento%20de%20Java.png)
 
 
-***
-**
+*******
+
 
 ### Tema: Programación Orientada a Objetos.
 ➝ **Paradigmas de programación.**
