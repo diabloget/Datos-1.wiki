@@ -1,5 +1,5 @@
 ### Tema: Programación orientada a objetos
-Breve introducción a Java.
+**Breve introducción a Java.**
  
 * Java es un lenguaje de programación orientado a objetos.
 * Se rije con la filosofía "write once, run anywhere" (es portable).
@@ -10,12 +10,12 @@ Breve introducción a Java.
 * Cada proceso de Java se ejecuta en una JVM aparte.
 * Java + JVM + utilidades para programar conforman una plataforma de software para el desarrollo de aplicaciones de usuario final.
   
-Existen Varias Plataformas en Java:
+**Existen Varias Plataformas en Java:**
  * SE (Estándar)
  * ME (Móbiles)
  * EE (Servers)
 
-Java se distribuye en varias formas:
+**Java se distribuye en varias formas:**
  * JRE ➝ Mínimo para ejecutar un programa en Java.
  * JDK ➝ JRE + SE
  * Servidores de aplicaciones ➝ Implementación de EE
