@@ -24,7 +24,7 @@
 
 
 ***
-
+**
 
 ### Tema: Programación Orientada a Objetos.
 ➝ **Paradigmas de programación.**
