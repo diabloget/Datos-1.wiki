@@ -80,6 +80,7 @@
   ➝ **Python**
   ➝ **Javascript**
 
+
 Diagrama de los tipos primitivos y de referencia (**Java**)
 
 ![Diagrama primitivo y referente](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Ejemplos%20Primitivos%20y%20referentes.png)
