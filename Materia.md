@@ -76,7 +76,7 @@
 * Posee muchas estructuras sintácticas.
 * Ejemplos:
   ➝ **Java**
-  ➝ **C++
+  ➝ **C++**
   ➝ **Python**
   ➝ **Javascript**
 
