@@ -87,5 +87,11 @@ Diagrama de los tipos primitivos y de referencia (**Java**)
 
 
 *******
+Posible Faltante: Temas vistos en clases opcionales.
 
+*******
+Clase de Herencia y Override
+
+*******
+21/8/19
 
