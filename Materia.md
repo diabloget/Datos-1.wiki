@@ -120,18 +120,18 @@ Dibujo
   ➝Peek: Ver el elemento en el tope.
 * Se puede implementar con listas o con Arrays.
 
- Class Stack {
-     private int maxsize;
-     private Object[] Stackarray;
-     private int topPosition = -1;
+` Class Stack {`
+     `private int maxsize;`
+     `private Object[] Stackarray;`
+     `private int topPosition = -1;`
     
-     void push(Object newObject) {
-         if(topPosition < maxsize) {
-             stackarray[++topPosition] = newObject;
-         }
-     }
- Object pop() {
-     return stackarray[topPosition--];
- }
+     `void push(Object newObject) {`
+         `if(topPosition < maxsize) {`
+             `stackarray[++topPosition] = newObject;`
+         `}`
+     `}`
+ `Object pop() {`
+     `return stackarray[topPosition--];`
+ `}`
 
 
