@@ -120,6 +120,7 @@ Dibujo
   ➝Peek: Ver el elemento en el tope.
 * Se puede implementar con listas o con Arrays.
 
+`
  Class Stack {
      private int maxsize;
      private Object[] Stackarray;
@@ -132,5 +133,4 @@ Dibujo
  Object pop() {
      return stackarray[topPosition--];
  }
-
-
+`
