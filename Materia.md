@@ -93,5 +93,45 @@ Posible Faltante: Temas vistos en clases opcionales.
 Clase de Herencia y Override
 
 *******
+
 21/8/19
+Mucha Materia faltante.
+
+*******
+
+**Listas Circulares
+* Es una lista en la que cada nodo tiene un sucesor y un predecesor.
+  ➝ El sucesor del ¨último¨ es el ¨primero¨.
+  ➝ el predecesor del ¨primero¨ es el ¨último¨.
+* Iniciando en cualquier nodo, se puede recorrer la lista completa.
+Dibujo
+* El ¨first apunta al último elemento¨.
+* Son útiles cuando se necesita acceder rápidamente al inicio/fin de la lista.
+* El recorrido se detiene cuando el current es igual a first.
+
+**Pilas**
+* Conjunto de elementos colocados sobre el otro.
+* Únicamente se puede acceder al último elemento insertado.
+* Siempre se inseta al final (El final se llama tope).
+* Naturaleza LIFO (Last input, first output).
+* tiene 3 operaciones:
+  ➝Push: insertar n elemento en el tope.
+  ➝Pop: Eliminar el elemento en el tope.
+  ➝Peek: Ver el elemento en el tope.
+* Se puede implementar con listas o con Arrays.
+
+Class Stack {
+    private int maxsize;
+    private Object[] Stackarray;
+    private int topPosition = -1;
+    
+    void push(Object newObject) {
+        if(topPosition < maxsize) {
+            stackarray[++topPosition] = newObject;
+        }
+    }
+Object pop() {
+    return stackarray[topPosition--];
+}
+
 
