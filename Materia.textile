@@ -125,6 +125,7 @@ Dibujo
      private int maxsize;
      private Object[] Stackarray;
      private int topPosition = -1;
+
      void push(Object newObject) {
          if(topPosition < maxsize) {
              stackarray[++topPosition] = newObject;
