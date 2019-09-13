@@ -145,6 +145,7 @@ Dibujo
 * Consiste en buscar el menor elemento, sacarlo de la lista, ponerlo en otra y repetir hasta que la lista original esté vacía.
 * Este enfoque es costoso en términos de espacio.
 * Se puede mejorar.
+
 ![Selection Sort fotito](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Selection%20Sort.jpeg)
 
 static void selectSort() {
@@ -157,4 +158,5 @@ static void selectSort() {
 **Buble Sort**
 * Consiste en "empujar" el mayor hacia el final de la lista.
 * Únicamente se compara el elemento adyacente.
+
 ![Bubble Sort fotito](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Bubble.jpeg)
