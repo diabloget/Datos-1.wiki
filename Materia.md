@@ -135,3 +135,26 @@ Dibujo
      return stackarray[topPosition--];
  }
 `
+**Algorímos de Ordenamiendo**
+➝ Mantener listas de elementos ordenados es importante para facilitar las búsquedas.
+➝ Una lista de elementos desordenados no permite realizar búsquedas de manera eficiente.
+➝ Hay muchos algoritmos de ordenamiento.
+➝ La meta es encontrar algoritmos cada vez más eficientes.
+
+**Selection Sort**
+* Consiste en buscar el menor elemento, sacarlo de la lista, ponerlo en otra y repetir hasta que la lista original esté vacía.
+* Este enfoque es costoso en términos de espacio.
+* Se puede mejorar.
+![Selection Sort fotito](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Selection%20Sort.jpeg)
+
+static void selectSort() {
+    int end ? size-1;
+    far(int current=0; current < end; current ++) {
+        swap(current, minimo(current,end));
+    }
+}
+
+**Buble Sort**
+* Consiste en "empujar" el mayor hacia el final de la lista.
+* Únicamente se compara el elemento adyacente.
+![Bubble Sort fotito](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Bubble.jpeg)
