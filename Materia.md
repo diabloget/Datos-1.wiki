@@ -115,9 +115,9 @@ Dibujo
 * Siempre se inseta al final (El final se llama tope).
 * Naturaleza LIFO (Last input, first output).
 * tiene 3 operaciones:
-  ➝Push: insertar n elemento en el tope.
-  ➝Pop: Eliminar el elemento en el tope.
-  ➝Peek: Ver el elemento en el tope.
+  ➝ Push: insertar n elemento en el tope.
+  ➝ Pop: Eliminar el elemento en el tope.
+  ➝ Peek: Ver el elemento en el tope.
 * Se puede implementar con listas o con Arrays.
 
 `
@@ -136,10 +136,10 @@ Dibujo
  }
 `
 **Algorímos de Ordenamiendo**
-➝ Mantener listas de elementos ordenados es importante para facilitar las búsquedas.
-➝ Una lista de elementos desordenados no permite realizar búsquedas de manera eficiente.
-➝ Hay muchos algoritmos de ordenamiento.
-➝ La meta es encontrar algoritmos cada vez más eficientes.
+ ➝ Mantener listas de elementos ordenados es importante para facilitar las búsquedas.
+ ➝ Una lista de elementos desordenados no permite realizar búsquedas de manera eficiente.
+ ➝ Hay muchos algoritmos de ordenamiento.
+ ➝ La meta es encontrar algoritmos cada vez más eficientes.
 
 **Selection Sort**
 * Consiste en buscar el menor elemento, sacarlo de la lista, ponerlo en otra y repetir hasta que la lista original esté vacía.
@@ -160,3 +160,33 @@ static void selectSort() {
 * Únicamente se compara el elemento adyacente.
 
 ![Bubble Sort fotito](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Bubble.jpeg)
+
+**Insertion Sort**
+* La lista se divide en dos partes.
+ ➝ Elementos Ordenados.
+ ➝ Elementos Desordenados.
+* El algoritmo saca el primer elemento de la lista desordenada y lo inserta en la lista ordenada.
+* No existe dos listas apartes, la división es "lógica".
+* Al insertar en la lista ordenada, se van corriendo los elementos hasta encontrar la posición que le corresponde al elemento por insertar.
+
+void insertionSort(int[])A {
+    intin=0
+    intout=0
+    for(out=1; out < Alenght; out++) {
+        int temp = A[out];
+        in=out,
+        while(in > 0 && A[in-1]>=temp) {
+            A[in]=A[in-1];
+            --in;
+        }
+        A[in]=temp
+    }
+}
+
+**MergeSort**
+ ➝ Parte el array en dos.
+ ➝ Llama recursivamente en cada mitad.
+ ➝ Cuando la recursión llega a array de un elemento, se devuelve y empieza a unir un orden cada subarray.
+
+
+
