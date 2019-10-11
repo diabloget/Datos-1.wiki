@@ -225,10 +225,16 @@ Falta materia de árboles 9/10/11
 * El problema de tener una estructura en disco es la latencia asociada a ésta.
 * Los discos son sumamente lentos en comparación a la memoria principal.
 * Los B-Trees están optimizados para no tener tantas operaciones en el disco.
-* Un B-Tree gr
+* Un B-Tree gráficamente:
+
+![B-TreePicture](https://static.javatpoint.com/ds/images/b-plus-tree.png)
+ 
 * Los B-Tree reducen la profundidad del árbol.
 * Siempre está balanceado.
 * Los nodos se llaman páginas.
 * A excepción de la raíz, los nodos siempre están edio llenos.
 * Un B-Tree de orden m tiene lassiguientes características.
- ➝ Todos las hojas están en 
+ ➝ Todos las hojas están en el mismo nivel.
+ ➝ Todos los nodos tienen a lo sumo m ramas (y m-1 llaves)
+ ➝ Como mínimo cada nodo (excepto la raíz) tiene al menos m/z ramas.
+
