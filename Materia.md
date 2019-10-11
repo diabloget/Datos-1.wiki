@@ -212,3 +212,23 @@ Materia del viernes 20/9/19
   - Central > buscado, se busca en la mitad inferior
   - Central > buscado, se busca en la mitad superior
 
+***
+
+Falta materia de árboles 9/10/11
+
+***
+
+**Árboles B**
+* Sean árboles n-arios (de más de 2 hijos).
+* Optimizados para estar almacenados en el disco. Los árbolesvitos hasta el momento asumen están en memoria completamente.
+ ➝ No es factible hacer 
+* El problema de tener una estructura en disco es la latencia asociada a ésta.
+* Los discos son sumamente lentos en comparación a la memoria principal.
+* Los B-Trees están optimizados para no tener tantas operaciones en el disco.
+* Un B-Tree gr
+* Los B-Tree reducen la profundidad del árbol.
+* Siempre está balanceado.
+* Los nodos se llaman páginas.
+* A excepción de la raíz, los nodos siempre están edio llenos.
+* Un B-Tree de orden m tiene lassiguientes características.
+ ➝ Todos las hojas están en 
