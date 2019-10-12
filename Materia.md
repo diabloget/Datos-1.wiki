@@ -1,4 +1,4 @@
-### Tema: Programación orientada a objetos
+### Tema: Programación orientada a objetos  
 ➝ **Breve introducción a Java.**
  
 * Java es un lenguaje de programación orientado a objetos.
@@ -200,9 +200,9 @@ Materia del viernes 20/9/19
 * Los algoritmos vistos consideran la llave (el elemento de la lista) como una unidad indivisible.
  ➝ Por ejemplo 100 se considera como el número 100.
 * Sin embargo, Radix Sort divide la llave en cada uno de sus dígitos y ordena por cada uno de estos.
-* Radix = base/raiz del sistema numérico.
- ➝ Si se ordenan números en base 10, radix = 10
- ➝ Si se ordenan números en base 2, radix =2
+* Radix = base/raiz del sistema numérico.  
+ ➝ Si se ordenan números en base 10, radix = 10  
+ ➝ Si se ordenan números en base 2, radix =2  
 
 **Binary Search**
 * Busca un elemento en una lista/array ordenado.
@@ -220,7 +220,7 @@ Falta materia de árboles 9/10/11
 
 **Árboles B**
 * Sean árboles n-arios (de más de 2 hijos).
-* Optimizados para estar almacenados en el disco. Los árbolesvitos hasta el momento asumen están en memoria completamente.
+* Optimizados para estar almacenados en el disco. Los árbolesvitos hasta el momento asumen están en memoria completamente.  
  ➝ No es factible hacer 
 * El problema de tener una estructura en disco es la latencia asociada a ésta.
 * Los discos son sumamente lentos en comparación a la memoria principal.
@@ -229,10 +229,10 @@ Falta materia de árboles 9/10/11
 * Siempre está balanceado.
 * Los nodos se llaman páginas.
 * A excepción de la raíz, los nodos siempre están edio llenos.
-* Un B-Tree de orden m tiene lassiguientes características.
- ➝ Todos las hojas están en el mismo nivel.
- ➝ Todos los nodos tienen a lo sumo m ramas (y m-1 llaves)
- ➝ Como mínimo cada nodo (excepto la raíz) tiene al menos m/z ramas.
+* Un B-Tree de orden m tiene lassiguientes características.  
+ ➝ Todos las hojas están en el mismo nivel.  
+ ➝ Todos los nodos tienen a lo sumo m ramas (y m-1 llaves)  
+ ➝ Como mínimo cada nodo (excepto la raíz) tiene al menos m/z ramas.  
 * Un B-Tree gráficamente:
 
 ![B-TreePicture](https://static.javatpoint.com/ds/images/b-plus-tree.png)
