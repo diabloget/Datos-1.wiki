@@ -236,4 +236,39 @@ Falta materia de árboles 9/10/11
 * Un B-Tree gráficamente:
 
 ![B-TreePicture](https://static.javatpoint.com/ds/images/b-plus-tree.png)
+
+Árboles de expresión.
+* Una expresión es una secuencia de "tokens" (Componentes léxicos que siguen una estructura específica)
+ ➝ Operadores/palabras clave...
+* Un árbol de expresión es un árbol binario con las siguientes propiedades:
+ ➝ Cada hoja es un operando.    
+ ➝ Cada raíz son operadores.  
+ ➝ Cada subárbol es una subexpresión.  
+* Los compiladores usan árboles de expresión extensamente:
+ a*(b+c)+d
+![Arbol expresivo 1](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Untitled%20Diagram.png)
+
+* Para convertir el árbol o expresión, simplemente se debe recorrer el árbol con alguna de las siguientes formas:
+ ➝ Infijo (hijo izq, raiz, hijo derecha)
+ ➝ Postfijo (izquierda, derecha, raíz)
+ ➝ Pre-fijo (raíz, izquierda, derecha)  
+    infijo(nodo) {  
+        if(nodo!=null) {  
+            if(nodo == operador) {  
+                print '('  
+            }   
+            infijo(nodo.izq)  
+            print nodo.valor  
+            infijo(nodo.derecho)  
+            if(nodo ==operador) {  
+                print '('  
+            }  
+        }  
+...    
+
+((x+y) * (a-b)) es equivalente al siguiente árbol:  
+![Diagrama árbol expresivo 2](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/arbol%20expresivo%202.png)
+
+
+
  
