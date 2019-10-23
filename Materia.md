@@ -270,11 +270,11 @@ public class Singleton(){
  ➝ Contras:  
     ➝ Inserción/Eliminación si no hay especies.   
     ➝ No puede crecer/decrecer en demanda. 
-* Matrices.
- ➝ Es un array multidimensional.  
- ➝ Tiene filas y columnas.   
-
-** Listas Enlazadas**
+* Matrices.  
+ ➝ Es un array multidimensional.    
+ ➝ Tiene filas y columnas.     
+  
+**Listas Enlazadas**
 * Estructura de datos dinámica
 * Crece o decrece por demanda
 * No está contigua en memoria 
