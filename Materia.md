@@ -103,12 +103,12 @@ Modelar algo dependiendo de las características según del problema que tengo q
  ➝ Protected  
  ➝ Friendly (Default)  
 
-`public class Persona(){  `
-        `private String nombre;  `
-        `public int edad;  `
-        `protected long ID;  `
-        `String Apellidos;  `
-`}  `
+public class Persona(){  
+        private String nombre;  
+        public int edad;  
+        protected long ID;  
+        String Apellidos;  
+}  
  
 * Polimorfismo.
  ➝ Es parte del concepto de herencia.    
