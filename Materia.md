@@ -109,21 +109,147 @@ public class Persona(){
         protected long ID;  
         String Apellidos;  
 }  
- 
-* Polimorfismo.
- ➝ Es parte del concepto de herencia.    
- ➝ Es la habilidad de tratar a un hijo como un padre.  
- ➝ Reemplazar comportamientos del padre.  
+
+
+**Herencia.** 
+* Se dan Override y polimorfismo.
+
+![Ejemplo herencia](https://img-19.ccm2.net/9rQdzJHTWjmV47InEf9bHsdEySA=/c7d86be8b54b441fa0142862d79be814/ccm-encyclopedia/java-images-arbo.gif)
+
+**➝ Override:**
+class Ave{
+     ...
+     public void volar(){
+          sys.out("Estoy volando");
+     }
+*******
+class Avestruz extends Ave{
+     public int edad = 10;
+     @Override
+     public void volar(){
+          sys.out("No puedo volar");
+     }
+**➝ Polimorfismo.**
+   ➝ Es parte del concepto de herencia.    
+   ➝ Es la habilidad de tratar a un hijo como un padre.  
+   ➝ Reemplazar comportamientos del padre. 
 
 *******
 
-Clase de Herencia y Override
+**Tema: Diagramas de clases y patrones de diseño**
+
+SDLS (Software Development Life Cicle)
+* Recopilación de requerimientos ➝ Análisis de requerimientos ➝ Diseño de software ➝ Implementación ➝ Pruebas ➝ Instalación y mantenimiento.
+
+La ingeniería de software trata de crear código/software de calidad. El software de calidad puede ser determinado por varios aspectos como que sea funcionable, mantenible, reusable y que se ajuste al tiempo y presupuesto del proyecto.
+
+**Modelo Cascada:**
+Condujo a la crisis del software en los 80. Se duraba mucho tiempo para entregar el producto y cuando se hacía el software ya no era necesario. Además por su estructuctura se tornaba casi imposible realizar cambios al proyecto, pues se tendría que devolver a etapas más tempranas, significando más dinero y tiempo invertido. Por otro lado, no existía una comumicación con el cliente de manera constante.  
+
+**Modelo en espiral:**
+
+![Spiral ejemplo](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Spiral-Model-In-SDLC.png)
+
+Se realizan entregables de manera constates lo que permite realizar cambios a lo largo del proyecto. Es iterativo incremental. Las formas más comunes de este modelo es el Rational Unified Process, sin embargo, fracasó. De este modelo sale el UML.  
+* Agile: Scrum, XP
+
+**Diseño Orientado a Objetos**
+* Modelo para guiar el programador durante el proceso de diseño de software bajo el paradigma OO.
+* Provee un conjunto de principio para calificar que tan bien está el diseño de software.
+
+**Primera fase: Modelo Conceptual**
+* Entender el dominio del problema y crear un modelo conceptual. Este modelo se puede hacer a criterio del diseñador.
+* Debe ser fácil de entender.
+* Story Board.
+* ¿Cómo calza el software en el cuadro completo?
+
+**Segunda fase: Análisis**
+* Construir historias de usuario/requerimientos.
+* User stories siguen un formato: " yo como _rol quiero ser capaz de __acción__con el fin de objetivos
+* Se pueden crear prototipos para entender mejor el problema.
+
+**Tercera fase: Arquitectura**
+* Definir la estructura de la solución para cumplir los requerimientos funcionales y de calidad.
+* Documentar las decisiones.
+
+**Cuarta fase: Diseño detallado**
+* Construir de forma iterativa un diseño detallado del sistema a construir.  
+ ➝ Pase 1: Identifique las clases.    
+    ➝ Busque los sustantivos en las historias de usuario.    
+    ➝ Algunos sustantivos se convertirán en clases. Otros se eliminarán y otros se unen.  
+    ➝ Las clases deben tener una sola responsabilidad.  
+ ➝ Paso 2: Identifique asociaciones.  
+    ➝ Identificar cómo interactuán las clases entre sí.  
+    ➝ Una asociación tiende a convertirse en una atributo.  
+ ➝ Paso 3: Identifique atributos y métodos.  
+
+**Patrones de diseño**
+* Un patrón de diseño es una regularidad.
+* En el software hay regularidades o problemas recurrentes.
+* Reutilizar buenas soluciones es una buena práctica convencida por los ingenieros software. Basar nuevas soluciones en experiencias previos.  
+
+**Patrón de diseño:**
+* Solución general para un problema común en un contexto dado.
+* Es una buena práctica.
+* Son conocidos por muchos profesionales a nivel mundial.  
+
+**Existen tres tipos de patrones de diseño:**
+* Creacionales: Determinan cómo crear objetos.
+* Estructurales: Cómo usar objetos entre sí mediante composición.
+* De comportamiento: Cómo comunicar objetos sin componerlos directamente.  
+
+**Patrones Factory:**
+Crea una clase factory que crea objetos concretos mediante un selector. El caller no conoce las clases concretas.
+ 
+interface Dog {   
+     void bark();  
+}  
+class Rottweiller implements Dog {  
+     public void bark() {  
+    }  
+}  
+class Poodle implements Dog {  
+     public void bark() {  
+    }  
+}  
+class Dog_Factory {  
+     public static Dog getDog(DogTyped d) {  
+         if (d==DogTyped.BIG){  
+             return new Rottweiller();  
+         } else if (d==DogTyped.SMALL) {  
+             return new Poddle();  
+         } else {  
+             throw new Exception("Unknown Dog typed");  
+     }  
+}  
+enum DogType {  
+    SMALL,  
+    BIG;  
+}  
+
+**Facade:**
+Crea una clase que funcione como fachada para un subsistema complejo. El caller interactúa con el facade y no como con el subsistema directamente.  
+
+**Singleton:**
+Patrón que permite restringir la instancanciación de una clase. Únicamente se puede instanciar una sola clase.  
+
+public class Singleton(){
+        private static Singleton instance = null;
+        private Singleton(){}
+       public static synchronized Singleton getInstance(){
+           if(instance == null){
+                    instance = new Singleton();
+           }
+           return instance;
+       }
+}
+
 
 
 *******
 
 ### Estructuras de datos lineales.
-**TDA: Tipos de datos abstractos **
+**➝ TDA:Tipos de datos abstractos**
 * Fundamento matemático.
 
 **Tipos de estructuras de datos**
@@ -188,7 +314,7 @@ public class list {
 }  
   
 
-**Listas Circulares **
+**Listas Circulares**
 * Es una lista en la que cada nodo tiene un sucesor y un predecesor.
   ➝ El sucesor del ¨último¨ es el ¨primero¨.
   ➝ el predecesor del ¨primero¨ es el ¨último¨.
@@ -320,7 +446,7 @@ void insertionSort(int[])A {
 
 ![Árbol binario](https://hhmosquera.files.wordpress.com/2014/05/arbol1.png)
 
-** ¿Cómo se define un nodo en Java? **
+**¿Cómo se define un nodo en Java?**
 class Nodo {  
     int element;  
     Nodo right;   
@@ -394,7 +520,7 @@ private Nodo findMin(Nodo current){
     }  
 }  
   
-**¿Cómo se incerta 
+**¿Cómo se incerta...?**
 
 ** Árboles AVL **
 * Uno de los supuestos de los árboles es que proveen búsquedas rápidas.  
