@@ -1,6 +1,6 @@
-### Tema: Programación orientada a objetos  
-➝ **Breve introducción a Java.**
- 
+### Tema: Programación orientada a objetos    
+➝ **Breve introducción a Java.**  
+   
 * Java es un lenguaje de programación orientado a objetos.
 * Se rije con la filosofía "write once, run anywhere" (es portable).
 * Al compilar no se genera lenguaje máquina, si no que se genera un código intermedio conocido como ByteCode.
@@ -10,15 +10,15 @@
 * Cada proceso de Java se ejecuta en una JVM aparte.
 * Java + JVM + utilidades para programar conforman una plataforma de software para el desarrollo de aplicaciones de usuario final.
   
-**Existen Varias Plataformas en Java:**
- * SE (Estándar)
- * ME (Móbiles)
- * EE (Servers)
+**Existen Varias Plataformas en Java:**  
+ * SE (Estándar)  
+ * ME (Móbiles)  
+ * EE (Servers)  
 
-**Java se distribuye en varias formas:**
- * JRE ➝ Mínimo para ejecutar un programa en Java.
- * JDK ➝ JRE + SE
- * Servidores de aplicaciones ➝ Implementación de EE
+**Java se distribuye en varias formas:**  
+ * JRE ➝ Mínimo para ejecutar un programa en Java.  
+ * JDK ➝ JRE + SE  
+ * Servidores de aplicaciones ➝ Implementación de EE  
 
 ![Diagrama de Java ](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Diagrama%20Funcionamiento%20de%20Java.png)
 
@@ -27,23 +27,23 @@
 
 
 ### Tema: Programación Orientada a Objetos.
-➝ **Paradigmas de programación.**
+➝ **Paradigmas de programación.**  
 
 * En general es una forma de ver/entender/modelar el mundo.
 * En el ámbito del software, es un estilo fundamental de programación.
 
-**Determina cómo el programa ¨Ve¨ el mundo.**
+** Determina cómo el programa ¨Ve¨ el mundo.**
 * Determina cómo debe ser utilizado el lenguaje por el programador.
 * Algunos lenguajes son multiparadigma.
    ➝ No se hace una selección explícita en el código.
 
-**Hay cuatro paradigmas principales.**
-➝ Funcional.
-➝ Lógico.
-➝ Imperativo.
-➝ Orientado a objetos.
+** Hay cuatro paradigmas principales.**
+➝ Funcional.  
+➝ Lógico.  
+➝ Imperativo.  
+➝ Orientado a objetos.  
 
-**➝Paradigma Lógico.**
+** ➝Paradigma Lógico.**
 * El mundo se modela mediante predicados lógicos.
 * Se aplica directamente principios de matemática discreta.
 * Poco utilizado en aplicaciones comerciales.
@@ -52,8 +52,8 @@
 **➝Paradigma Funcional.**
 * El mundo se modela como funciones matemáticas.
 * Lenguajes 100% funcionales:
-  ➝ **Lisp**
-  ➝ **Scheme**
+  ➝ **Lisp**  
+  ➝ **Scheme**  
 * Permite declarar funciones por parámetro, retomar funciones, entre otras.
 * Muchos lenguajes modernos han incorporado este paradigma por conveniencia.
 * Expresiones Lambda.
@@ -65,10 +65,10 @@
 * Gramaticalmente simples.
 * Se consideran como nivel de obstrucción bajo.
 * Ejemplos:
-  ➝ **C**
-  ➝ **C++**
+  ➝ **C**  
+  ➝ **C++**  
 
-**➝Paradigma Orientado a Objetos.**
+** ➝Paradigma Orientado a Objetos.**
 * El mundo se modela como objetos del mundo real junto con su interacción.
 * Muy naturales para el ser humano.
 * Facilitan la re-utilización de código.
@@ -87,24 +87,113 @@ Diagrama de los tipos primitivos y de referencia (**Java**)
 
 
 *******
-Posible Faltante: Temas vistos en clases opcionales.
+
+**Conceptos básicos de la programación orientada a objetos.**  
+
+**Objetos:**
+Es abstracto. Se caracterizan por tener atributos y comportamiento. Todos los objetos son referencias. Todos los atributos deben ser por general privados.
+
+**Abstracción:**
+Modelar algo dependiendo de las características según del problema que tengo que solucionar, dejando de lado todo aquello innecesario o complejo.
+
+**Encapsulamiento:**  
+* Modificadores de Acceso: 
+ ➝ Private  
+ ➝ Public  
+ ➝ Protected  
+ ➝ Friendly (Default)  
+
+public class Persona(){  
+        private String nombre;  
+        public int edad;  
+        protected long ID;  
+        String Apellidos;  
+}  
+ 
+* Polimorfismo.
+ ➝ Es parte del concepto de herencia.    
+ ➝ Es la habilidad de tratar a un hijo como un padre.  
+ ➝ Reemplazar comportamientos del padre.  
 
 *******
+
 Clase de Herencia y Override
 
-*******
-
-21/8/19
-Mucha Materia faltante.
 
 *******
 
-**Listas Circulares
+### Estructuras de datos lineales.
+**TDA: Tipos de datos abstractos **
+* Fundamento matemático.
+
+**Tipos de estructuras de datos**
+* Listas enlazadas
+ ➝ Soporta operaciones como add, addFirst, addLast, remove, removeFirst.
+* Árboles.
+* Grafos.
+* Colas/pilas. 
+* Set/Conjuntos  
+* Maps/Diccionarios.  
+* Array.  
+ ➝ Colección finita y bien definida de elementos de x tipo.    
+ ➝ Cada elemento esta contiguo uno al otro en memoria.    
+ ➝ int[] = new int[x]    
+  
+ ➝ Pros: Rápida lectura y escritura  
+  
+ ➝ Contras:  
+    ➝ Inserción/Eliminación si no hay especies.   
+    ➝ No puede crecer/decrecer en demanda. 
+* Matrices.
+ ➝ Es un array multidimensional.  
+ ➝ Tiene filas y columnas.   
+
+** Listas Enlazadas**
+* Estructura de datos dinámica
+* Crece o decrece por demanda
+* No está contigua en memoria 
+* Lista secuencial de los elementos 
+* Cada elemento es un nodo 
+* Un nodo es un objeto compuesto por dos elementos:  
+ ➝ EL valor que guarda un dato.  
+ ➝ Referencia al siguiente elemento de la lista.  
+ ➝ La lista tiene una referencia al primer elemento.   
+ ➝ La referencia al primer elemento debe protegerse.  
+ ➝ El último nodo apunta a null.    
+
+class Nodo {   
+    private int dato;  
+    private Nodo siguiente;  
+    public Nodo(int dato){  
+         this.dato = data;  
+         this.siguiente = null;  
+    }  
+
+public class list {  
+     private nodo first;   
+     public list(){  
+         this.first = null;   
+     }  
+    public void addLast(int e){  
+         if(this.first==nulll){  
+               this.first = new Nodo(e);  
+         }else{  
+           Nodo current = this.first;  
+           while(current.next != null){  
+                current = current.next;  
+          }
+         current = current.next;  
+    }  
+     
+}  
+  
+
+**Listas Circulares **
 * Es una lista en la que cada nodo tiene un sucesor y un predecesor.
   ➝ El sucesor del ¨último¨ es el ¨primero¨.
   ➝ el predecesor del ¨primero¨ es el ¨último¨.
 * Iniciando en cualquier nodo, se puede recorrer la lista completa.
-Dibujo
+Dibujo.  
 * El ¨first apunta al último elemento¨.
 * Son útiles cuando se necesita acceder rápidamente al inicio/fin de la lista.
 * El recorrido se detiene cuando el current es igual a first.
@@ -183,7 +272,7 @@ void insertionSort(int[])A {
     }
 }
 
-**MergeSort**
+**Merge Sort**
  ➝ Parte el array en dos.
  ➝ Llama recursivamente en cada mitad.
  ➝ Cuando la recursión llega a array de un elemento, se devuelve y empieza a unir un orden cada subarray.
@@ -191,7 +280,15 @@ void insertionSort(int[])A {
 
 *******
 
-Materia del viernes 20/9/19
+**Quick Sort**   
+* El más popular de los algoritmos de ordenamiento.   
+ ➝ El más rápido en la mayoría de clases.   
+ ➝ Particiona el arreglo en dos y se llaman recursivamente en cada mitad.     
+* El paso inicial es calcular el pivote. El pivote es el elemento central del arreglo.  
+* Internamente compara los elementos previos y posteriores al pivote contra el valor del pivote.  
+* Hace swap a los elementos para colocarlos en la mitad que le corresponde.  
+* Cuando los indeces se cruzan, se recorre en cada mitad.  
+    
 
 *******
 
@@ -214,7 +311,108 @@ Materia del viernes 20/9/19
 
 ***
 
-Falta materia de árboles 9/10/11
+### Tema: Árboles Binarios.
+* Un árbol es una estructa de datos jerárquica, es decir, la forma en la que se conectan los elementos permite identificar niveles de importancia.  
+* Los árboles se componene de nodos. Cada nodo contiene un dato y una o más referencias a otros nodos.  
+* En un árbol binario, cada nodo tiene a lo sumo dos nodos.  
+* Existen árboles binarios N-arios, en los que los nodos pueden tener más de dos nodos.
+* Estructura básica de un árbol binario:
+
+![Árbol binario](https://hhmosquera.files.wordpress.com/2014/05/arbol1.png)
+
+** ¿Cómo se define un nodo en Java? **
+class Nodo {  
+    int element;  
+    Nodo right;   
+    Nodo left;   
+}  
+
+**¿Cómo se define el árbol?**
+class BST {  
+    Nodo root = null;  
+    boolean isEmpty(){  
+      return root == null;  
+    }  
+}  
+
+**¿Cómo se busca en el árbol?**
+boolean contains(int e){  
+     return this.contains(e, root);  
+}  
+private boolean contains(int element; Nodo current){  
+    if(current == null){  
+         return false;  
+    } else if (element < current.element){  
+         return contains(e, current.left);  
+    }else if(element > current.right){  
+         return constains(e, current.right);  
+    }else{  
+       return true;  
+    }  
+}  
+
+**¿Cómo se elimina un elemento en el árbol?**
+* Hay tres posibles escenarios:
+ ➝ Si el nodo que se elimina es un hijo:  
+   ➝ En este caso simplemente se "rota" la referencia. * Si el nodo por eliminar tiene un solo hijo.  
+   ➝ En este caso, se salta el nodo por eliminar y su hijo lo remplaza.  
+ ➝ Si el nodo por eliminar tiene dos hijos. En este caso:  
+   ➝ Se busca el elemento menor en el subárbol derecho o el mayor en el subárbol izquierdo.  
+   ➝ Se copia el elemento encontrado en 1 el nodo por eliminar.  
+   ➝ Se ejecuta el proceso de eliminación a partir de la posición en la que se copió el elemento encontrado en 1. 
+
+private Nodo remove(int e; Nodo c){  
+    if(nodo == null){  
+          return null;  
+    }  
+    if (e < c.value){  
+         c. left = remove(e, c.left);  
+    }  
+    else if(e > c.value){  
+        c.right = remove(e, c.right);  
+    }  
+    else if(c.left != null && c.right != null){  
+        c.value = findmin(c.right).value;  
+        c = c.right = remove(c.value. c.right);  
+    }else{  
+        c. left != null ? c.left : c.right;  
+    }  
+    return c;  
+}  
+
+**¿Cómo encontrar el mayor/menor?**
+public Nodo findMin(){  
+    return this.findmin(this.root);  
+}  
+private Nodo findMin(Nodo current){  
+    if(current==null){  
+        return null;  
+    }else if(current.left==null){  
+        return current;  
+    }else {  
+        return findMin(current.left);  
+    }  
+}  
+  
+**¿Cómo se incerta 
+
+** Árboles AVL **
+* Uno de los supuestos de los árboles es que proveen búsquedas rápidas.  
+* Dependiendo del orden de inserción se puede obtener un árbol binario degenerado:
+* ¿Qué sucede en este caso?
+ ➝ Se pierde la rapidez para buscar y se reduce a una búsqueda secuencial.  
+* AVL significa Adelson-Velskii-Landis.
+* Es un árbol binario de búsqueda con una combinación de balance para asegurar que la búsqueda sea óptima.  
+* La altura a la izquierda no puede diferir en más de 1 con respecto a a la derecha. 
+* Niveles de un árbol. 
+* La altura de un árbol es el nivel máximo + 1.
+* Cada nodo tiene el factor de balance como atributo.
+** ¿Cómo se inserta en un AVL? **
+* Igual que en un BTS.
+* Puede resultar en una violación de balance.
+* En caso de violación. se aplica una rotación. 
+* Hay varios casos. 
+* El balance en cada nodo no puede difererir en -1,0,1.
 
 ***
 
