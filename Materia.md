@@ -593,6 +593,58 @@ private Nodo findMin(Nodo current){
 ((x+y) * (a-b)) es equivalente al siguiente árbol:  
 ![Diagrama árbol expresivo 2](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/arbol%20expresivo%202.png)
 
+***
+**Estructuras de datos generales**
+* Los grafos son estructuras de datos generales aplicables en muchas áreas como
+ ➝ Sociología.
+ ➝ Química.
+ ➝ Geografía.
+ ➝ Criminología.
+* Un grafo g agrupa entidades que representan conceptos.
+* Se compone de vértices/nodos que representan cada entidad y de aristas/arcos que representan relaciones entre los nodos.
+![Graph 1](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Diagrama%20de%20datos%20generales1.png)
+G={V,A}
+v={1,2,6}
+A={(1,2), (2,1), (2,6), (6,2), (1,6), (6,1)}
+* Un grupo puede ser dirigido o no dirigido. El ejemplo anterior es un grafo no dirigido. El siguiente es un grafo dirigido.
+![Graph 2](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Grp2.png)
+G={V,A}
+v={1,2,6}
+A={(1,2), (1,6), (2,6), (6,2)}
+* Los arcos pueden traer magnitud creando un grafo con peso.
+![Graph 3](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph3.png)
 
+* El grado de un nodo es la cantidad de conexiones en los que participa. 
+ ➝ Por ejemplo:  
+   Cartago = 5  
+* En un grafo dirigido hay grado saliente y entrante.
+![Graph 4](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph4.png)
+ Entrante(x) = 3
+ Saliente(x) = 2
+* Un camino P={V1, V2, V3,...,Vn}, es el conjunto de vértices que conectan V0 ➝ Vn
+* Un ciclo es un camino que empieza y termina en el mismo nodo.
+* Un grafo es un acíclico si no tiene ciclos.
+* Un DAG (directed acyclic graph) es un nodo dirigido sin ciclos.
+**¿Cómo se implementa un grafo?**
+* Hay dos formas:
+ ➝ Matriz de adyacencia.
+ ➝ Listas de adyacencia.
+*Matriz de adyacencia:
+Dado un grafo de n vértices, se construye una matriz nxn dónde cada elemento aij tiene uno de los siguientes valores.
+aij = 1 si hay arco de vi-vj, 0 si no.
+![Graph 5](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph5.png)
 
- 
+Si el grafo tuviera pesos, en vez de 1 se pondría el peso y en vez de 0, se pondría infinito.
+* Una lista de adyacencia es una lista enlazada donde cada elemento es un nodo de grafo. Cada elemento tiene una lista con las conexiones.
+
+* Elegir entre una y otra forma depende de:
+ ➝ Algoritmos por aplicar.
+ ➝ Densidad del grafo.
+    ➝ Alta ➝ Matriz.
+    ➝ Baja ➝ Lista.
+**¿Cómo se recorre un grafo?**
+* Se recorre dese un nodo específico y hasta recorrer todos los nodos alcanzables.
+* Recorrida por anchura. (Fifo)
+![Graph 6](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph6.png)
+* Recorrida por profundidad (Lifo).
+![Graph 7](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph7.png)
