@@ -648,3 +648,23 @@ Si el grafo tuviera pesos, en vez de 1 se pondría el peso y en vez de 0, se pon
 ![Graph 6](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph6.png)
 * Recorrida por profundidad (Lifo).
 ![Graph 7](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/Estruct%20Gen%20Graph7.png)
+
+******
+
+**Algoritmo de Warshall (Cierre transitivo)
+* Permite determinar si hay camino entre cualquier par de nodos del grafo.
+* Calcula la matriz de caminos de un grafo G de n vértices representado por la matriz de adyacencia A.
+* Define una secuencia de matrices, Pa, P1...,Pn. Los elementos de cada matriz Pn[i,j] tienen un cero si no hay camino, o 1 si hay camino de Vi a Vj a través de Vx. 
+
+![Warshall grafo ](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/diagrama%20Warshall%20grafo%201.png)
+![](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/fc2.png)
+* ... Así sucesivamente hasa llegar a P5.
+
+** Algoritmo de camino más corto para todos los vértices.
+* Se podría aplicar dijkstra para todos los vértices, pero sería ineficiente.
+* El algoritmo de floyd-Warshall es más directo para calcular las rutas óptimas para todos los ´vertices.
+* El grafo se representa con la matriz de pesos. Si no hay arco/arista se considera infinito.
+* La vigonal es infinita.
+* Al igual que warshall, genera matrices de nxn. En cada paso, se incorpora un nuevo vértice y se evalúa sus rutas.
+* De igual forma, se generan n matrices de predecesores.
+![](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20de%20la%20materia/fc1.png)
